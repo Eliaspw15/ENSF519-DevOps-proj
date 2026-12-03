@@ -1,4 +1,4 @@
-name: Configure and deploy React application
+- name: Configure and deploy React application
   hosts: terraform_servers
   become: yes
 
